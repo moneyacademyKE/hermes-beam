@@ -32,7 +32,7 @@ jobs:
         working-directory: hermes_beam
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Erlang, Rebar3, and Gleam
         uses: erlef/setup-beam@v1
@@ -59,7 +59,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run Babashka worker tests when available
         if: hashFiles('babashka_workers/bb.edn', 'babashka_workers/test/**/*.clj') != ''
